@@ -11,7 +11,7 @@ Creator of **[Tossakan AI](https://github.com/IAM-SuperBoy/tossakan-ai-releases)
 
 - Parallel agents, sub-agents & A2A conversations
 - Conflict-free task orchestration with isolated Git worktrees
-- Durable memory, per-level cost tracking &  crash recovery
+- Durable memory, per-level cost tracking & `--resume` crash recovery
 - Web-first multi-pane workspace (Chat, FileView, Editor, Terminal, Browser, Tasks, SubAgents)
-- Process Monitor & Multi-Stack Debugger ()
+- Process Monitor & Multi-Stack Debugger (`/process`)
 - Living Artifacts (Decks, Docs, Sheets & Dashboards) & Enterprise Connectors
