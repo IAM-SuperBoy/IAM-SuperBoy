@@ -1,6 +1,6 @@
 # Hi, I'm Nattawut Ngampatipatpong (IAM-SuperBoy)
 
-Creator of **[Tossakan AI](https://github.com/IAM-SuperBoy/tossakan-ai-releases)** — a collaborative multi-agent AI coding harness built with Rust and Next.js.
+Creator of **[Tossakan AI](https://github.com/IAM-SuperBoy/tossakan-ai-releases)** — a collaborative multi-agent AI coding harness built for speed with cutting-edge technology.
 
 > **Same idea. Same room. Same tool.** Inspired by **Tossakan** (the legendary ten-headed king who can act on many fronts at once), Tossakan AI brings people, AI agents, and context into the same place through **Projects → Channels → Ideas**.
 
